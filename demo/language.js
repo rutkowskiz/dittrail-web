@@ -1,11 +1,11 @@
 const translations = {
     en: {
         languageAria: "Language",
-        pageTitle: "DitTrail v0.14 Beta — Download",
-        metaDescription: "Download DitTrail v0.14 Beta for Windows, Apple Silicon and Intel Macs.",
+        pageTitle: "DitTrail v0.15 Beta — Download",
+        metaDescription: "Download DitTrail v0.15 Beta for Windows, Apple Silicon and Intel Macs.",
         backHomeAria: "Back to the DitTrail home page",
-        eyebrow: "DOWNLOAD · v0.14",
-        lead: "Choose the DitTrail v0.14 Beta version for your operating system and download the application. New in v0.14: independent CW playback speed, SimQSO radio available from the start, and improved decoder and training controls.",
+        eyebrow: "DOWNLOAD · v0.15",
+        lead: "Choose DitTrail v0.15 Beta for your operating system. New in v0.15: CW recognition with keyboard or key responses, listening with spoken character confirmation, Morse code dictation, and redesigned settings.",
         downloadOptionsAria: "Downloads",
         downloadWindows: "Windows",
         downloadMacArm: "Mac · Apple Silicon",
@@ -27,11 +27,11 @@ const translations = {
     },
     pl: {
         languageAria: "Język",
-        pageTitle: "DitTrail v0.14 Beta — Pobierz",
-        metaDescription: "Pobierz DitTrail v0.14 Beta dla Windows oraz komputerów Mac z Apple Silicon i Intel.",
+        pageTitle: "DitTrail v0.15 Beta — Pobierz",
+        metaDescription: "Pobierz DitTrail v0.15 Beta dla Windows oraz komputerów Mac z Apple Silicon i Intel.",
         backHomeAria: "Powrót na stronę główną DitTrail",
-        eyebrow: "POBIERANIE · v0.14",
-        lead: "Wybierz wersję DitTrail v0.14 Beta odpowiednią dla swojego systemu i pobierz aplikację. Nowości w v0.14: niezależne tempo odsłuchu CW, radio SimQSO dostępne od początku oraz ulepszony dekoder i obsługa treningu.",
+        eyebrow: "POBIERANIE · v0.15",
+        lead: "Wybierz DitTrail v0.15 Beta dla swojego systemu. Nowości w v0.15: rozpoznawanie CW z odpowiedzią klawiaturą lub kluczem, słuchanie z głosowym potwierdzeniem znaku, dyktando Morse’a i przeprojektowane ustawienia.",
         downloadOptionsAria: "Pobieranie",
         downloadWindows: "Windows",
         downloadMacArm: "Mac · Apple Silicon",
@@ -54,11 +54,11 @@ const translations = {
     },
     de: {
         languageAria: "Sprache",
-        pageTitle: "DitTrail v0.14 Beta — Download",
-        metaDescription: "DitTrail v0.14 Beta für Windows sowie Macs mit Apple Silicon und Intel herunterladen.",
+        pageTitle: "DitTrail v0.15 Beta — Download",
+        metaDescription: "DitTrail v0.15 Beta für Windows sowie Macs mit Apple Silicon und Intel herunterladen.",
         backHomeAria: "Zurück zur DitTrail-Startseite",
-        eyebrow: "DOWNLOAD · v0.14",
-        lead: "Wähle die passende Version von DitTrail v0.14 Beta für dein Betriebssystem und lade die Anwendung herunter. Neu in v0.14: unabhängiges CW-Wiedergabetempo, SimQSO-Funkgerät von Anfang an verfügbar sowie verbesserter Decoder und Trainingsablauf.",
+        eyebrow: "DOWNLOAD · v0.15",
+        lead: "Wähle DitTrail v0.15 Beta für dein Betriebssystem. Neu in v0.15: CW-Erkennung mit Antwort per Tastatur oder Morsetaste, Hören mit gesprochener Zeichenbestätigung, Morse-Diktat und neu gestaltete Einstellungen.",
         downloadOptionsAria: "Downloads",
         downloadWindows: "Windows",
         downloadMacArm: "Mac · Apple Silicon",
@@ -80,11 +80,11 @@ const translations = {
     },
     it: {
         languageAria: "Lingua",
-        pageTitle: "DitTrail v0.14 Beta — Download",
-        metaDescription: "Scarica DitTrail v0.14 Beta per Windows e Mac Apple Silicon o Intel.",
+        pageTitle: "DitTrail v0.15 Beta — Download",
+        metaDescription: "Scarica DitTrail v0.15 Beta per Windows e Mac Apple Silicon o Intel.",
         backHomeAria: "Torna alla home di DitTrail",
-        eyebrow: "DOWNLOAD · v0.14",
-        lead: "Scegli la versione di DitTrail v0.14 Beta adatta al tuo sistema operativo e scarica l'applicazione. Novità nella v0.14: velocità di ascolto CW indipendente, radio SimQSO disponibile fin dall'inizio e miglioramenti al decoder e ai controlli di allenamento.",
+        eyebrow: "DOWNLOAD · v0.15",
+        lead: "Scegli DitTrail v0.15 Beta per il tuo sistema operativo. Novità nella v0.15: riconoscimento CW con risposta tramite tastiera o tasto telegrafico, ascolto con conferma vocale del carattere, dettato Morse e impostazioni rinnovate.",
         downloadOptionsAria: "Download",
         downloadWindows: "Windows",
         downloadMacArm: "Mac · Apple Silicon",
@@ -106,11 +106,11 @@ const translations = {
     },
     cs: {
         languageAria: "Jazyk",
-        pageTitle: "DitTrail v0.14 Beta — Stažení",
-        metaDescription: "Stáhni DitTrail v0.14 Beta pro Windows a Macy s Apple Silicon nebo Intelem.",
+        pageTitle: "DitTrail v0.15 Beta — Stažení",
+        metaDescription: "Stáhni DitTrail v0.15 Beta pro Windows a Macy s Apple Silicon nebo Intelem.",
         backHomeAria: "Zpět na domovskou stránku DitTrail",
-        eyebrow: "STAŽENÍ · v0.14",
-        lead: "Vyber si verzi DitTrail v0.14 Beta pro svůj operační systém a stáhni aplikaci. Novinky ve v0.14: nezávislá rychlost poslechu CW, rádio SimQSO dostupné od začátku a vylepšený dekodér i ovládání tréninku.",
+        eyebrow: "STAŽENÍ · v0.15",
+        lead: "Vyber si DitTrail v0.15 Beta pro svůj operační systém. Novinky ve v0.15: rozpoznávání CW s odpovědí klávesnicí nebo telegrafním klíčem, poslech s hlasovým potvrzením znaku, diktát v Morseově abecedě a přepracovaná nastavení.",
         downloadOptionsAria: "Stažení",
         downloadWindows: "Windows",
         downloadMacArm: "Mac · Apple Silicon",
@@ -132,11 +132,11 @@ const translations = {
     },
     es: {
         languageAria: "Idioma",
-        pageTitle: "DitTrail v0.14 Beta — Descarga",
-        metaDescription: "Descarga DitTrail v0.14 Beta para Windows y Mac con Apple Silicon o Intel.",
+        pageTitle: "DitTrail v0.15 Beta — Descarga",
+        metaDescription: "Descarga DitTrail v0.15 Beta para Windows y Mac con Apple Silicon o Intel.",
         backHomeAria: "Volver a la página principal de DitTrail",
-        eyebrow: "DESCARGA · v0.14",
-        lead: "Elige la versión de DitTrail v0.14 Beta para tu sistema operativo y descarga la aplicación. Novedades de v0.14: velocidad de escucha CW independiente, radio SimQSO disponible desde el inicio y mejoras en el decodificador y los controles de entrenamiento.",
+        eyebrow: "DESCARGA · v0.15",
+        lead: "Elige DitTrail v0.15 Beta para tu sistema operativo. Novedades de v0.15: reconocimiento de CW con respuesta mediante teclado o llave telegráfica, escucha con confirmación vocal del carácter, dictado en código Morse y ajustes rediseñados.",
         downloadOptionsAria: "Descargas",
         downloadWindows: "Windows",
         downloadMacArm: "Mac · Apple Silicon",
@@ -160,8 +160,8 @@ const translations = {
 
 const LANGUAGE_KEY = "dittrail-language";
 const LEGACY_LANGUAGE_KEY = "dittrail-demo-language";
-const DOWNLOAD_COUNT_API = "https://api.github.com/repos/rutkowskiz/dittrail-web/releases/tags/v0.14-beta";
-const DOWNLOAD_ASSET_NAMES = ["DitTrail-v0.14-windows-x64.exe", "DitTrail-v0.14-macos-arm64.dmg", "DitTrail-v0.14-macos-x64.dmg"];
+const DOWNLOAD_COUNT_API = "https://api.github.com/repos/rutkowskiz/dittrail-web/releases/tags/v0.15-beta";
+const DOWNLOAD_ASSET_NAMES = ["DitTrail-v0.15-windows-x64.exe", "DitTrail-v0.15-macos-arm64.dmg", "DitTrail-v0.15-macos-x64.dmg"];
 let currentDownloadCount = null;
 
 function getPolishDownloadLabel(count) {
